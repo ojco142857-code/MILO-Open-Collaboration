@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Mathematical Forum (GitHub Discussions)
+    url: https://github.com/ojco142857-code/MILO-Open-Collaboration/discussions
+    about: Ask open questions, discuss blocking cases in the 3x3 magic square of squares problem, or propose cross-checks.
+  - name: MILO Project Official Website
+    url: https://cuadradosmagicos3x3.com/
+    about: Browse published MILO theorems, notebooks, and formal verification records.

@@ -1,0 +1,45 @@
+name: Request a Closure or Cross-Check / Solicitar un cierre o cruce
+description: Ask if the MILO Project already has a verified Lean 4 proof or reduction for a blocking case in the 3x3 magic square of squares problem.
+title: "[Request] "
+labels: ["collaboration", "verification-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reaching out! If the MILO Project already has a formally verified proof (Lean 4.36.0 + Mathlib + SymPy) for your blocking case, we will publish and share the complete self-contained repository free of charge.
+        ¡Gracias por escribir! Si el Proyecto MILO ya tiene demostrada y verificada en Lean 4.36.0 + Mathlib + SymPy la configuración donde está bloqueado, publicaremos y le compartiremos gratuitamente el repositorio completo.
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Branch / Rama del problema
+      options:
+        - "N1 (omega(E) = 1)"
+        - "N2 (omega(E) = 2)"
+        - "N3 (omega(E) = 3, E = p^a q^b r^c)"
+        - "omega(E) >= 4"
+        - "Constructive search (9/9, 8/9, 7/9)"
+        - "Other / Otra"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Blocking configuration or equation / Configuración o ecuación bloqueada
+      description: Specify the exact configuration (e.g. CFF, EFF, ECE, exponent pattern, divisibility condition, or Diophantine equation).
+      placeholder: "Example: E = p^2 q^b r^c, Bridge 3, configuration I0:0000/0011/0101..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: need
+    attributes:
+      label: What would help you most? / ¿Qué le sería más útil?
+      options:
+        - label: Lean 4.36.0 + Mathlib formal proof / Prueba formal en Lean 4
+        - label: Algebraic / Gaussian reduction / Reducción algebraica o gaussiana
+        - label: SymPy / exact arithmetic cross-check / Cruce exacto en SymPy
+        - label: General discussion / Discusión matemática abierta
+  - type: textarea
+    id: references
+    attributes:
+      label: Optional references or links / Referencias o enlaces opcionales
+      description: Link to your paper, repository, or notes if you wish to share them.
